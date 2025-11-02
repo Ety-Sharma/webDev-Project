@@ -1,0 +1,13 @@
+# Node modules (do NOT upload)
+node_modules/
+#Environment variables
+.Environment
+#Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+#System/Editor files
+.DS_store
+.vscode/
+Thumbs.db
